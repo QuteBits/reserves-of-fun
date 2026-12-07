@@ -16,7 +16,7 @@ Let's wait and see...
 
 ## 30.11.2026
 
-Well, today is the day! **140 people and counting**, 3 categories, 3k USD for the first place each. Which track should I pick? RTL is pretty open technically but has a creative restriction on characters. Nora gives almost complete creative freedom but I need to use their studio (looks super nice but I need to see if it will eat too much of my time to use it vs. creating a couple of API wrappers around BFL and just streamload image and video generation using my scripts). And Studio Babelsberg goes hardcore technical on the challenge but I'll leave that one for the pros.
+Well, today is the day! **140 people and counting**, 3 categories, 3k USD for the first place each. Which track should I pick? RTL is pretty open technically but has a creative restriction on characters. Nura gives almost complete creative freedom but I need to use their studio (looks super nice but I need to see if it will eat too much of my time to use it vs. creating a couple of API wrappers around BFL and just streamload image and video generation using my scripts). And Studio Babelsberg goes hardcore technical on the challenge but I'll leave that one for the pros.
 
 After registering everywhere, I went to the BFL Studios and checked the goodies. FLUX... **FLUX 3.1 preview**, just for us? I think my eye just experienced a teardrop :D How awesome is that???
 
@@ -30,7 +30,7 @@ Well, that's nonsense I thought - and did a remix with 3.1 straight away. The co
 
 ![](img/roadster.PNG)
 
-I also saw some people being able to generate seriously cool shots. The most memorable one was probably the western guy telling his young daughter (I suppose) that he is to be liked. Not gonna judge the plot but the visuals and audio sync were something that made me want to rewatch the scene several times over:
+I also saw some people being able to generate seriously cool shots. The most memorable one was probably a drunk western guy telling his young daughter (I suppose) that he is to be liked. Not gonna judge the plot but the visuals and audio sync were something that made me want to rewatch the scene several times over:
 
 ![](img/cowboy.PNG)
 
@@ -51,9 +51,13 @@ Lighting & Palette: Classic Western naturalism, rich ochre, sepia, warm terracot
 Audio & Atmosphere: Gentle creak of wooden floorboards, faint dry wind and distant crickets outside, the quiet clink of a glass set down on timber, intimate close-miked dialogue with natural pauses.
 ```
 
+I mean, look at him go, drinking whiskey with milk! Life must be tough out there...
+
+![](img/look-at-him-go-milk.PNG)
+
 ## 01.12.2026
 
-Today was the **Nora Showdown**. They gave us 5 super cool styles to work with and one of them is super nice:
+Today was the **Nura Showdown**. They gave us 5 super cool styles to work with and one of them is super nice:
 
 ![](img/style-mediterranean-1.PNG)
 
@@ -61,7 +65,7 @@ I mean, look how cool it is! Remind me of a long-lost art style of early **Broke
 
 ![](img/style-mediterranean-2.PNG)
 
-That's it, that cut it for me - no pirates this time, I'm going with the Nora track!
+That's it, that cut it for me - no pirates this time, I'm going with the Nura track!
 
 Someone also mentioned that it's possible to create scenes and **storyboards using Blender** and then "restyle" them into proper stills. That idea sounds great as you get a full artistic control over the scene creation and models are great at restyling. The only problem is it would probably take time so... I'll just trust my drawing skills on this one :)
 
@@ -163,7 +167,7 @@ Locations and props look great as well:
 ![](img/smart-sheet-anime.png)
 ![](img/prop_1_bike-0.png)
 
-Another thing I noticed is that **restyling in Nora lowers the quality considerably**, look at this prop being simply recolored. Not sure if it's Nora's styling prompts or the nature of FLUX models - but I guess another rule to add: **BETTER TO ONE-SHOT ASSETS TO GET HIGH QUALITY**.
+Another thing I noticed is that **restyling in Nura lowers the quality considerably**, look at this prop being simply recolored. Not sure if it's Nura's styling prompts or the nature of FLUX models - but I guess another rule to add: **BETTER TO ONE-SHOT ASSETS TO GET HIGH QUALITY**.
 
 ![](img/prop_1_bike-1.png)
 
@@ -197,21 +201,22 @@ Ok, time to make the checkpoint entry. I guess I've figured out my workflow for 
 
 ```markdown
 Current workflow and status:
+
 ================================================================================
-0. [100%](manual) Script - 2-minute trailer for a fictional movie
-1. [100%](manual) Artistic direction - on top of a specific video style, what are the color palettes, symbolic props, visual metaphors etc.?
-2. [100%](Suno) Music - OST parts shaping the atmosphere
-3. [30%](manual + `gemma3-12B` + ElevenLabs + Suno) Audio - Audio effects, narrator voice, character dialogue snippets
+# 0. [100%](manual) Script - 2-minute trailer for a fictional movie
+# 1. [100%](manual) Artistic direction - on top of a specific video style, what are the color palettes, symbolic props, visual metaphors etc.?
+# 2. [100%](Suno) Music - OST parts shaping the atmosphere
+3. [85%](manual) Storyboard - Handdrawn sketches of all the scenes
+4. [20%](gemma3-12B + Nura Studios + FLUX 3.1) Characters - get all character sheet variations
+    - characters are shaped but no satisfying renders or variations yet
+5. [20%](gemma3-12B + Nura Studios + FLUX 3.1) Locations - get all location references
+6. [10%](gemma3-12B + Nura Studios + FLUX 3.1) Props - get all prop renders and variations
+    - largely done
+7. [30%](gemma3-12B + ElevenLabs + Suno) Audio - Audio effects, narrator voice, character dialogue snippets
     - still need some dialogue snippets done
     - still need some environment audio snippets
-4. [20%](manual, FLUX 3.1) Characters - get all character sheet variations
-    - characters are shaped but no satisfying renders or variations yet
-5. [20%](manual, FLUX 3.1) Locations - get all location references
-6. [10%](manual, FLUX 3.1) Props - get all prop renders and variations
-7. [85%](manual) Storyboard - Handdrawn sketches of all the scenes
-    - largely done
-8. [0%] Videos - final renders of the scenes, just enough materials for one good edit
-9. [0%] Editing - Prepare the final cut
+8. [0%](gemma3-12B + FLUX 3.0) Videos - final renders of the scenes, just enough materials for one good edit
+9. [0%](manual) Editing - Prepare the final cut
 ```
 
 **Less than 5 days to go**.
