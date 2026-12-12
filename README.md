@@ -320,9 +320,17 @@ Here're some of his friends: the "spark of the company" that convinces them to g
 ![](img/Nate.png)
 ![](img/Joline.png)
 
+And of course, my favorite, **Dave**. Dave is the most chill person on earth, wearing the same tshirt of his favorite band at all occasions, no matter if he meets friends or travels to China to sit in a fancy opera:
+
+![](img/Dave.png)
+
 Or here's one that has itself as an ingredient (I hoped it would help the video generation to keep the scar more consistently):
 
 ![](img/eait-it.PNG)
+
+Anyways, the main crew is ready!!! Time to make some takes now.
+
+![](img/The%20Crew.png)
 
 Another thing I've noticed both in creating character variants from references or redoing an image in several steps, from the original image: **FLUX seems to slowly shrink character heads and converge their facial features to some kind of a face archetype**. Doing Omni references to the scenes did the same **not only with the characters but with the overall style and mood of the scene**. Looks like **AI shrinks pretty much everything if you use it sequentially on the same asset.
 
@@ -336,9 +344,14 @@ While doing props, I understood why "model sheet" is still in Experimental mode.
 
 Otherwise LOTS of fun with the props:
 
-![](img/Opera%20chair.png)
 ![](img/Real%20Bike.png)
 ![](img/Caterpila.png)
+
+And of course everything we need for a great **neo opera** ;)
+
+![](img/Opera.png)
+![](img/Opera%20chair.png)
+![](img/tradition.png)
 
 And even a potential remix of a character closeup for an OST cover:
 
