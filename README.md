@@ -4,7 +4,9 @@
 
 _TL;DR: watch the final cut: [Reserves *f Fun: Wrath of the Caterpillar](https://www.youtube.com/watch?v=ubiMyTVZzoE)_
 
-**Reserves \*f Fun** is an AI-generated trailer for a fictional movie about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
+**Reserves \*f Fun** is an AI-generated trailer for a fictional **neo action adventure** about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
+
+Genre: **NEO ACTION ADVENTURE**
 
 Here's my journey for the FLUX: In Production hackathon. It's my second AI-generated video ever (first one being the one for AR26 half a year ago), let's see how far can I push it this time ;)
 
