@@ -3,6 +3,8 @@
 ![](img/poster-opera.jpg)
 
 _TL;DR: watch the final cut: [Reserves *f Fun: Wrath of the Caterpillar](https://www.youtube.com/watch?v=ubiMyTVZzoE)_
+_Note: Soundtrack (4 tracks) can be found in the `./ost` folder as `.mp3` files_
+_Note: Final story, artistic direction and storyboard are at the end of this diary_
 
 **Reserves \*f Fun** is an AI-generated trailer for a fictional **neo action adventure** about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
 
@@ -212,6 +214,7 @@ Lol, making AI generate stuff like that and listening back to it is quite funny 
 Also I need to start toying with the ideas around creating a poster:
 
 ![](img/title.png)
+![](img/title2.png)
 
 Ok, time to make the checkpoint entry. I guess I've figured out my workflow for this competition and I just hope I will have enough time and credits to finish it by Friday!
 
@@ -253,20 +256,23 @@ Today I came up with my first storyboard. Not very granular, **very broad multi-
 
 ![](img/story-2.PNG)
 
+Aaand... I've made the **initial renders of all the key moments** and put them on top of the music. Rewatching it again and again to imagine what cuts will come inbetween now...
 
-all super-draft initial shots
-[ ] first full storyboard and list of characters
-[ ] some photos here
-[ ] some assets here
+One thing is certain: I will need to think the characters and their outfits through A LOT! Their consistency will highly depend on that.
 
 ## 08.12.2026
 
-[ ] 8.12 third storyboard, all shots
+Finished several character sheets. The level of detail I need to go through to make them recognizeable, is massive. And **woman characters seem to be much more difficult to design than man characters**: all these tiny details that matter during close ups: **earrings, bracelets, necklaces, distinct skin features, even a tiny silver chain with a pendulum on an ankle...** They play a huge role in the actual quality of the takes... Designing a male is like 1-2-3 - ready! Makes me feel like I'm a simpleton! :D
+
+**Third revision of the storyboard complete!**
+
 ![](img/story-3.PNG)
+
+and transfered into a digital format, from now on I can implement it scene by scene. 40 shots, is it not too many for a 2-minute feature?
+
 ![](img/story-4.PNG)
-[ ] some assets here
-[ ] comment about a bear and grounding stuff (curvy bust ban on 4 vs bear graphically chopping off the arm on 2)
-[ ] girls are much more difficult to reference, makes me feel like a simpleton
+
+**One thing I don't like about FLUX is the grounding levels.** It's like ok, I'm not creating any bad or unsafe content here - but come on, why trying to define a non-neutral bust size for a character sheet ("she has a larger curvy bust size") gets my render banned - but generating a grizzly bear chopping a man's arm off in a very graphical way is ok??? How am I supposed to describe a woman body in a non-bannable way? I can't omit these details after all (unless I wanted to create average similarly looking characters).
 
 After 12 hours of endless directing, I managed to crash the product. Other people seem to experience something similar here and there as well:
 
@@ -276,42 +282,237 @@ It turned out to be a non-trivial issue: apparently you can't really use **visua
 
 ![](img/goddamn2.PNG)
 
-[ ] Decided to convert the original asset for John into Timmy and make him John's brother. Can't age the characters so who cares... Or can I?
-[ ] 1k vs 4k first frame
+Now, the problem I currently have is that none of the characters given as original assets, make sense for my story. They are all too young (teenagers) and the only adult person is like their dad or something... So I **decided to convert one of the original characters into an older version of themselves** or just create **an older brother**
+
+**Aging characters in the same scene turned out to be brutally hard**. FLUX just puts both characters into the scene and there's not much I can do about it :( Or can I? Here's a trick that worked: **put both versions of the character into the reference image** and then when generating the video, **ask one of them to escape the scene and then appear in the place of the other character** doing something.
+
+Another issue: turns out generating **1K reference images creates REALLY malformed characters**:
 
 ![](img/wow-1k-beauty.PNG)
+
+So I need to create a **4K** version if I want them to look properly in the scene:
+
 ![](img/ok-4k.PNG)
+
+So much better.
 
 ## 09.12.2026
 
-[ ] sleep at 6-12, wake up, slow bfl and bikes riding backweards, no competiution for me
-[ ] winners of the competition!
-[ ] shrinking heads idea
-[ ] (take 7) "Throughout the whole shot the camera very slowly moves downwards" - Camera moves downwards sometimes generates a non-straight movement, sometimes starting it by going up...
-        * some patterns like that are very hard to generate and top-down view is never top-down really unless you generate a video from scratch.
+Think, generate, edit, sleep, repeat... I've completely messed up my sleeping cycle: went to sleep at 6am and even then my brain wanted to continue, I even felt like going to sleep is the last thing I actually want to do in the moment. Anyways, I need a good sleep or I won't be able to produce with a fresh head later.
+
+Woke up at 12 and remembered about the side-competition happening. And the deadline is today. Well, I could use one of my scenes to create a vibe video around it: a night drive on MX bikes: just put one short cut as reference and then ask FLUX to extend it again and again and again and again...
+
+Also I need to complete creating my character sheets, otherwise I can't even make the first complete edit...
+
+Sounded like a cool plan and a much needed small distraction but the reality was different: with all the new FLUX 3.1 release announcements, the **BFL Studios** was sooooo slow. And clicking through the videos took so much time that I abandoned this idea after 3 hours of going 100% on doing this vibe video. Also I got tired of getting shots where bikes move backwards, people sitting backwards on the bikes, having 3 legs - or even arranging people on the bikes would be often wrong, me wasting the precious credits I got :/
+
+Ok, let's switch to generate the character sheets.
+
+![](img/finally-all.PNG)
+
+I had such a blast with the characters! Here's the main character, who does not anything amazing about him but that's exactly how one could show him growing throught the movie:
+
+![](img/John.png)
+
+Here're some of his friends: the "spark of the company" that convinces them to go on a journey, "the Muscle" (with a silly starfish tattoo on his neck) and "the Beauty":
+
+![](img/Lin_holiday.png)
+![](img/Nate.png)
+![](img/Joline.png)
+
+Or here's one that has itself as an ingredient (I hoped it would help the video generation to keep the scar more consistently):
+
+![](img/eait-it.PNG)
+
+Another thing I've noticed both in creating character variants from references or redoing an image in several steps, from the original image: **FLUX seems to slowly shrink character heads and converge their facial features to some kind of a face archetype**. Doing Omni references to the scenes did the same **not only with the characters but with the overall style and mood of the scene**. Looks like **AI shrinks pretty much everything if you use it sequentially on the same asset.
+
+Also if I name my characters something like "Nate - Business", referencing them would sometimes just put a suit on them in the video! :D I guess that has more to do with Nura Studios and how they embed the references? Or is it FLUX feature?
+
+One other bit I noticed was this: asking the camera to go in a straight line ("... Throughout the whole shot the camera very slowly moves downwards in a straight line ...") still creates a non-straight movement, sometimes even in an opposite direction from what I've asked for. The **hardest angle to generate is still the "drone footage top-down view angle"**. I managed to get 3-4 seconds of it from random shots though, just asking it to do several camera angles from above.
+
+While doing props, I understood why "model sheet" is still in Experimental mode. Here's a model sheet for a set of pants, shoes and a bandana (outfit for the Shinobi group in the movie). WHY DOES IT KEEPS ADDING A BULLETPROOF VEST???
+
+![](img/lol-vest.PNG)
+
+Otherwise LOTS of fun with the props:
+
+![](img/Opera%20chair.png)
+![](img/Real%20Bike.png)
+![](img/Caterpila.png)
+
+And even a potential remix of a character closeup for an OST cover:
+
+![](img/ost_cover.png)
+
+Finishing the day with the first **complete edit**. Now what's left is just redoing EVERY SINGLE SCENE to add all the details (lens flare effects for the sun, lasers shining through the smoke in the opera shots, tiny weather details in the chase scene, lighting and specific scars for the S character etc.)
 
 ## 10.12.2026
 
-[ ] getting more credits, im almost late
+Time is getting tight... And I desperately need more credits. I've burned through 220000 from 300000 ones given originally and I already see that in 6-8 hours I will be done. **Need to ask for some help urgently**. If I'm correct, I need about 200k more.
 
-[ ] first time doing proper AI video generation (last time when I generated 8 completely independant scenes without references doesn't really count as "proper")
-[ ] 1:06am, have been going for 14 hours straight (probably will hit about 70-80h commitment in total)
-    399888 credits spent... Around 400 refernce shots (+assets) and 500 videos
-    - **Attempt #1 (3-6.12):** 3 loc / 0 prop / 4 char / 1 scene (1 shot, 1 images, 1 videos)
-        - realised the style didn't work for my ideas, changed the style
-    - **Attempt #2 (6-8.12):** 1 loc / 1 prop / 9 chars / 1 scene (13 shots, 30 images, 29 videos)
-        - realised what kind of key scenes I might create and got ready for a clean attempt
-    - **Attempt #3 (8-11.12):** 5 loc / 7 prop / 10 chars / 7 scenes (34 shots, **386 images, 444 videos**)
-        - made the first cut
-        - lessons:
-            - too many characters
-            - too many scenes with too many characters at once
-            - know the shot names, otherwise too primitive
-            - learned how to hard-reset the model to give MUCH better output from references
-            - love it, I want more
+I got 50k. And a promise to get me another 100k. That's amazing but I feel like I need to be a bit more careful with generating new takes, it will be close.
 
-[ ] 03:25am full review, 55 tasks to complete it... Shiet
+Ok, let's start generating all the scenes with proper references now!
+
+I've discovered probably **the most useful trick** that increases the quality of video cuts dramatically: if you use a reference image, often the video will be super stiff or lack quality in any sense of the word. But **if you start the prompt with something like "Very quickly: shut down the scene and all the light sources and then switch it back on", it starts to look like magic. Here's an example without that trick and one random sample with the trick, where you could see a HUGE difference in quality:
+
+![](img/without.PNG)
+![](img/with.PNG)
+
+And I had to do that **A LOT**. Basically FLUX 3.0 feels like a model that you can ask to render 4-5 details and not more (otherwise iit just collapses completely and the cuts start resembling some primitive computer strategy game with very bad graphics) - and before it even starts, you have to artifically force it to have something similar to an electric shock or a heart attack, otherwise its outputs look very weak. And you can't really use the Omni reference retouche much because with each remix it will destroy the original reference / art direction a bit. But if you get to the point where you one-shot a take properly, it does magic!
+
+## 11.12.2026
+
+It's 1:06am and I have been going for 14 hours straight (probably will hit about 70-80h commitment in total)... I'm so exhausted but I have to move on. I've burned through almost all the credits and I still need about 50 rerenders...
+
+Statistics so far:
+```markdown
+399888 credits spent... Around 400 refernce shots (+assets) and 500 videos
+- **Attempt #1 (3-6.12):** 3 loc / 0 prop / 4 char / 1 scene (1 shot, 1 images, 1 videos)
+    - realised the style didn't work for my ideas, changed the style
+- **Attempt #2 (6-8.12):** 1 loc / 1 prop / 9 chars / 1 scene (13 shots, 30 images, 29 videos)
+    - realised what kind of key scenes I might create and got ready for a clean attempt
+- **Attempt #3 (8-11.12):** 5 loc / 7 prop / 10 chars / 7 scenes (34 shots, **386 images, 444 videos**)
+    - made the first cut
+    - lessons:
+        - too many characters
+        - too many scenes with too many characters at once
+        - know the shot names, otherwise too primitive
+        - learned how to hard-reset the model to give MUCH better output from references
+        - love it, I want more
+```
+
+03:25am full review, finished my **full review of all the takes in the final edit**: 55 things to fix... Shiet... But I won't give up, I can make it! Here's how my edit / scenario looked like in the end:
+
+![](img/scenario.PNG)
+
+It's 9pm, I'm doing the absolute last edits with just 3096 credits left and... Nura shutdown the credit usage. NOOOOOOOOOO! Anyways, I'm ok :)
+
+![](img/nura-what.PNG)
+
+About 80 hours, 500 video takes and 1000 images later... it's done! So exhausted. And happy :)
 
 ![](img/nice.PNG)
 
+If you got here, here's a gift for you: the actual story, artistic direction and the storyboard I created when doing it:
+
+```markdown
+## Plot
+
+3 guys and 2 girls have been friends for a very long time, they are in their late 20s, all single, slowly settling down for a very calm and chill life somewhere peaceful. But a peaceful life might also be a life where nothing ever happens to you and they start feeling it. It's shown through the lense of the main character, John.
+
+At the same time there is a viral phenomenon, the group called Shinobi that does absolutely insane dangerous tricks (some absolutely novel extreme sport akin to parkour and base jumping - but novel). And nobody knows who they are or where they live.
+
+One day the four friends gather together as usual the girl (Lin) is late. She runs inside and tells the guys that she might have figured out how to find Shinobi group. They all just make a decision to go for a trip, anticipating a short and inspiring adventure.
+
+They land in China in one of the megapolises and start looking for the group. The more they look, the more slightly strange things start to happen but it doesn't stop them. If anything, they all start getting more and more excited and brave in exploring the city and its communities, getting into more and more exotic and dangerous places. One of them starts feeling uneasy, something is not right. Then he disappears and the group thinks that he bailed out. Suddenly they find him and he... blind. And he just says to the group to run, run away while they can.
+
+Then in a very quick series of events the group starts escaping that place and a gargantuan amount of action happens to them: many strange people running after them in the city, the group escaping on dirt bikes from an absolutely gigantic truck following them and crashing evertything on its way, the girl somehow ended up in a situation where she needs to jump off a skyscraper. And so on and so on.
+
+They manage to escape but barely. Some adventures have a point of no return and they have probably reached it and turned back. Very happy to be alive and not being able to look at the world the same way as before.
+
+## Art direction
+
+- Title: bright yellow (color of danger) with * (in "*f", instead of "of") being a light bulb with a yellow butterfly flying around it
+- First half: static, symmetric, yellow'ish tones, desaturated palettes, solitude, day and sunshine all the way
+- Reach the point of no return
+- Second half: vivid, asymmetric, chaotic, moving, organic, speck in the universe, mostly at night
+- Start with the Sun (in the West), end with a Blood Moon (in the East)
+
+## Scenes (39 shots)
+
+### Scene 1: Boredom
+Music: monotone drone / ambient track
+
+00:00-00:03 Burning sun in the middle of the screen, cloudless sky, sounds of heat, summer, several tiny butterflies flying around
+00:03-00:07 Top-down drone footage of a perfect clean biotech or university sector, lots of white, green, straight lines, people walking, slow camera rotating
+    Narrator: "We built ourselves a good life..."
+00:07-00:10 [@john] exits his shift and says goodbye to the [@clerk]. Clean building, almost sterile
+00:10-00:11 [@john] at home, getting himself milk from the fridge
+00:11-00:12 [@john] in the living room watching TV
+    Narrator: "Safe..."
+00:12-00:14 [@john] in the living room, after eating his food, assembling a rubick's cube. The shot is from the front, showing him age by a couple of years
+00:14-00:15 closeup on the rubick's cube final move, it being assembled with each face having same colors
+00:15-00:20 [@john] is completely devastated by the emptiness of his existense and slowly puts the cube down
+    Narrator: "Perhaps, too safe..."
+
+### Scene 2: Hook / trigger
+Music: uplifting beat
+
+00:20-00:22 [@john], [@joline], [@nate], [@el] are sitting in a cafe and [@lin] appears
+    [@lin]: "Guys, have you seen this?"
+00:22-00:25 [@lin] shows a social media video on her smartphone where 4-5 [@shinobee] are performing some parkour, jumping from building roof to another
+    [@lin]: "Shinobi has released a new video"
+00:25-00:27 [@john], [@joline], [@nate], [@el] look at eachother as if asking eachother "are you thinking what I'm thinking?"
+    [@lin]: "I think I know how to find them. So..."
+00:27-00:30 Shot of flight tickets in a hand
+    Narrator: "So we made our first step into the unknown..."
+
+### Scene 3: Embarking on a journey
+Music: [@xiuxiu] doing an intro for her performance
+
+00:30-00:32 A shot of a hand covered in intricate traditional chinese clothes
+00:32-00:39 [@john], [@joline], [@nate], [@el], [@lin] turn up in China, observing the vastness of a megapolis
+00:39-00:40 The same hand in chinese clothes does a pluck on a guqin
+00:40-00:43 [@nate] face closeup, his widened eyes looking at the city and him slowly saying "FAAAAA...", realising what they're getting themselves into
+
+### Scene 4: Extatic
+Music: [@xiuxiu] starting the main part of her performance
+
+00:43-00:46 Turnaround shot of [@john], [@joline], [@nate], [@el], [@lin] soaking in whatever they see in the middle of Shanghai. Overwhelming euphoria.
+00:46-00:49 A beautifully dressed woman opens a door into the opera where every performer wears very traditional clothes. The scene is prepared for someone important to perform (it's going to be [@xiuxiu])
+00:49-00:52 [@lin] shows up in the sky, showing several silouettes moving fast across the roofs. It's the first time they spotted the Shinobi team
+    [@lin]: "Look! Look!"
+00:52-00:55 starting a [@bike]
+
+-> fit buying and starting the motorcycle scene here somehow?
+
+### Scene 5: Reaching a point of no return
+Music: [@xiuxiu] performing an insanely difficult opera part, intensifying more and more
+
+00:55-00:57 Frontal dramatic shot of [@xiuxiu], a unique opera singer, starting to sing, very rapid stoccato
+    Narrator: "But the deeper we went..."
+00:57-00:59 [@el] on the street, feeling that someone is watching him, turns around and the figure (one of the [@shinobee]) quickly disappears behind a corner
+00:59-01:01 [@joline] staying in the crowd and someone suddenly taps her on the back, she quickly looks around but there's nobody there...
+01:01-01:04 Frontal closeup of [@xiuxiu] intesifying her stoccato
+    Narrator: "The stranger it got..."
+01:04-01:06 Sudden appearance of [@scar], saying to [@nate] and [@joline] that they have to turn back while they can
+    [@scar]: "Turn back while you can..."
+01:06-01:08 [@hand] drawing a line in the sand in front of [@john], [@joline], [@nate] and [@el]
+01:08-01:11 [@twins] appear in front of a lonely [@el]
+01:11-01:13 [@john], [@joline], [@nate], [@lin] open some door with a screetch discovering [@el] in bad clothes on a dirty mattress, on his knees...
+01:13-01:18 [@el] slowly raises his head with eyes closed. He opens them and you can see that he's blind (shock moment). Then he shouts "RUN!"
+    [@el]: "RUN!!!"
+
+### Scene 6: Culmination
+Music: [@xiuxiu] culmination of her performance, very very highly pitched notes
+
+01:20-01:22 [@john], [@joline], [@nate] and [@lin] escaping some warehouse and hundreds of [@shinobee] are pursuing them, sprawling from every hole possible
+01:22-01:27 [@scar] saving an unconscious [@lin]: she grabs her and breaks through the window, jumping off several hundred meters from a skyscraper, wearing a parachute. It all happens in the night, allowing to show amazing views of Shanghai at night, from a high attitude.
+01:27-01:28 [@john] kissing [@joline] against the wall in a forsaken hospital - the tiniest moment for romance in the middle of chaos around them
+01:28-01:30 [@scar] and [@lin] jumping into a swimming pool to hide under water from something
+01:30-01:34 [@john], [@joline], [@nate] and [@lin] escaping from a huge yellow Catterpillar truck (driven by [@shinobee]) on 2 dirt bikes, driving on a wrong lane in the city, trying to outpace the truck that causes tremendous mayhem while chasing them
+01:34-01:39 Top-down footage, absolute chaotic movements with all the [@john], [@joline], [@nate] and [@lin] escaping from the Catterpillar and hundreds of [@shinobee] closing in on them
+01:39-01:42 [@joline] escapes through a corridor of a forsaken hospital, opens the door and... something kicks her unconscious
+01:42-01:47 [@joline] eyes closing and tear flying out of it into the viewer...
+    Narrator: "Just breathe..."
+
+### Scene 7: Just breathe
+Music: very chill nostalgic downtempo music
+
+01:47-01:58 [@joline] opens her eyes and discovers herself in the back of an off-road truck with [@john], [@nate] and [@lin] and two [@bike]. They are slowly driving towards the night city and the camera slowly shifts towards the night sky with the blood moon right in the middle of it.Title appears on top of it, with "*f" covering the moon and a yellow butterfly flying towards it
+01:58-02:00 Fade out
+
+### Deleted Scene: Night Drive
+
+The plot and scenario for a movie trailer is the following. Study it and help me to come up with one long (60s) "deleted scene" where they all chill and drive on three Huskwarna dirt bikes around a sundown / blood moon Shanghai for the whole minute, on top of a great nostalgic up-tempo beat. No words, just scenes after scenes of great views and small glimpses where you can see they are friends and it evokes some feelings in the viewer like "I wish I'd be one of them". Very visual, mesmerizing, continuous movement somewhere without a goal or a purpose - and they don't need either... Something that would be great to watch after the action-packed trailer.
+```
+
 ![](img/final-credits.PNG)
+
+## 12.12.2026
+
+Created a small vibe video for one of the soundtrack songs, I think I should do that for all of them. Or at least **release the soundtrack** on YouTube or something.
+
+![](img/nightdrive.PNG)
+![](img/nightdrive-2.PNG)
