@@ -1,10 +1,20 @@
-# Reserves *f Fun
+# Reserves *f Fun: Wrath of the Caterpillar
 
-![](img/title.png)
+![](img/poster-opera.jpg)
 
-**Reserves \*f Fun** is an AI-generated trailer for a fictional movie about a group of friends embarking on a one-of-a-kind journey. Or at least that's what they thought...
+_TL;DR: watch the final cut: [Reserves *f Fun: Wrath of the Caterpillar](https://www.youtube.com/watch?v=ubiMyTVZzoE)_
+
+**Reserves \*f Fun** is an AI-generated trailer for a fictional movie about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
+
+Here's my journey for the FLUX: In Production hackathon. It's my second AI-generated video ever (first one being the one for AR26 half a year ago), let's see how far can I push it this time ;)
+
+Maybe the best image describing my **layered process** and overall progress in one JPEG is showing the state of all the key moments side-by-side on various dates:
+
+![](img/iterations-mini.jpg)
 
 ## 17.11.2026
+
+https://www.encodeclub.com/programmes/bfl-flux-in-production
 
 Just saw an email from Encode mentioning there will be a **FLUX: In Production** hackathon, 2 weeks of creating AI-generated shorts and movies! And who is organising it? Black Forest Labs!!! Woah, count me in! I have NO IDEA WHATSOEVER what I'm going to build but whatever it's going to be, it's going to be awesome.
 
@@ -197,6 +207,10 @@ Than ever before...
 
 Lol, making AI generate stuff like that and listening back to it is quite funny :)
 
+Also I need to start toying with the ideas around creating a poster:
+
+![](img/title.png)
+
 Ok, time to make the checkpoint entry. I guess I've figured out my workflow for this competition and I just hope I will have enough time and credits to finish it by Friday!
 
 ```markdown
@@ -219,6 +233,83 @@ Current workflow and status:
 9. [0%](manual) Editing - Prepare the final cut
 ```
 
+Overall loving it, people are posting some amazing stuff and you can feel some real passion here. Here's **some awesome fashion idea** from one of the users today:
+
+![](img/fashion.PNG)
+
+Today I came up with my first storyboard. Not very granular, **very broad multi-shot scenes, with one or two key shots each**. First thing I'll do is to put "landposts" here and there: key moments that the whole movie has to have. These will hold the plot together. And maybe I'm overestimating my skills a bit, because it's quite a bit of story to squeeze into 2 minutes... with what, 6-7-8 characters? Anyways, I will be doing it **layer-by-layer** as I planned, starting from a VERY RAW DRAFT and then redoing it again and again and again, each time just slightly better than the last one. Because one thing I need from it all is: **consistency**. Because what sense would it make to have one great rendered scene in the middle of 10 low-quality ones? I'd rather have 10 "good scenes" without a single great one - at least it will look **whole** and I'd be able to tell a story.
+
+![](img/story-1.PNG)
+
 **Less than 5 days to go**.
 
 ![](img/ok.PNG)
+
+## 07.12.2026
+
+**Second storyboard** done!
+
+![](img/story-2.PNG)
+
+
+all super-draft initial shots
+[ ] first full storyboard and list of characters
+[ ] some photos here
+[ ] some assets here
+
+## 08.12.2026
+
+[ ] 8.12 third storyboard, all shots
+![](img/story-3.PNG)
+![](img/story-4.PNG)
+[ ] some assets here
+[ ] comment about a bear and grounding stuff (curvy bust ban on 4 vs bear graphically chopping off the arm on 2)
+[ ] girls are much more difficult to reference, makes me feel like a simpleton
+
+After 12 hours of endless directing, I managed to crash the product. Other people seem to experience something similar here and there as well:
+
+![](img/goddamn.PNG)
+
+It turned out to be a non-trivial issue: apparently you can't really use **visual references for video generation** :( So all you can do with all that character / location / prop creations is to generate awesome starting / ending frames for videos (because FLUX can handle it for image generation) which then could be used to create videos. And you can endlessly remix videos using text prompts but that's about it. If you need a shot where the first frame doesn't have the character in it, you're kinda doomed. Forget any character integrity inbetween scenes in this case. So what I'm doing now is I create fake scene starting scenarios where all assets are in the frame - and then **nudge the scene to set everyone into place and direct the desired action from there**.
+
+![](img/goddamn2.PNG)
+
+[ ] Decided to convert the original asset for John into Timmy and make him John's brother. Can't age the characters so who cares... Or can I?
+[ ] 1k vs 4k first frame
+
+![](img/wow-1k-beauty.PNG)
+![](img/ok-4k.PNG)
+
+## 09.12.2026
+
+[ ] sleep at 6-12, wake up, slow bfl and bikes riding backweards, no competiution for me
+[ ] winners of the competition!
+[ ] shrinking heads idea
+[ ] (take 7) "Throughout the whole shot the camera very slowly moves downwards" - Camera moves downwards sometimes generates a non-straight movement, sometimes starting it by going up...
+        * some patterns like that are very hard to generate and top-down view is never top-down really unless you generate a video from scratch.
+
+## 10.12.2026
+
+[ ] getting more credits, im almost late
+
+[ ] first time doing proper AI video generation (last time when I generated 8 completely independant scenes without references doesn't really count as "proper")
+[ ] 1:06am, have been going for 14 hours straight (probably will hit about 70-80h commitment in total)
+    399888 credits spent... Around 400 refernce shots (+assets) and 500 videos
+    - **Attempt #1 (3-6.12):** 3 loc / 0 prop / 4 char / 1 scene (1 shot, 1 images, 1 videos)
+        - realised the style didn't work for my ideas, changed the style
+    - **Attempt #2 (6-8.12):** 1 loc / 1 prop / 9 chars / 1 scene (13 shots, 30 images, 29 videos)
+        - realised what kind of key scenes I might create and got ready for a clean attempt
+    - **Attempt #3 (8-11.12):** 5 loc / 7 prop / 10 chars / 7 scenes (34 shots, **386 images, 444 videos**)
+        - made the first cut
+        - lessons:
+            - too many characters
+            - too many scenes with too many characters at once
+            - know the shot names, otherwise too primitive
+            - learned how to hard-reset the model to give MUCH better output from references
+            - love it, I want more
+
+[ ] 03:25am full review, 55 tasks to complete it... Shiet
+
+![](img/nice.PNG)
+
+![](img/final-credits.PNG)
