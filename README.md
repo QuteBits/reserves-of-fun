@@ -156,7 +156,9 @@ Minimalistic intro, braums. Proceed to more tension and anticipation of a dream 
 Deep reese bass, some (very few) detuned guqin plucks, metallic megapolis textures, thunder sounds, FX chops and occasional chopped female vocal fragments with heavy reverb, plus breathy adlibs used as texture. Dramatic fills here and there starting from the middle, dense braums around the final part.
 ```
 
-And what do you know, there's **yet another high-caliber hackathon** now running in parallel:
+As a result, I got one track that sounded like a very modern take on an opera - and it had so much drive to it that I couldn't help listening it on repeat. I guess I'll use that as a main track and **show an opera as a metaphor for the whole adventure** alongside with all the scenes! And it's so far from the normal opera that I feel it needs a different name... **neo opera**. :D
+
+What do you know, there's **yet another high-caliber hackathon** now running in parallel:
 
 ![](img/another-one.PNG)
 
@@ -350,6 +352,8 @@ Or here's one that has itself as an ingredient (I hoped it would help the video 
 Anyways, the main crew is ready!!! Time to make some takes now.
 
 ![](img/The%20Crew.png)
+
+After a while, my takes finally start to take some nice shape. My opera shots now look proper: truly beautiful outfit, a chair deserving the performance - and all the smokes and lazers around it :D
 
 Another thing I've noticed both in creating character variants from references or redoing an image in several steps, from the original image: **FLUX seems to slowly shrink character heads and converge their facial features to some kind of a face archetype**. Doing Omni references to the scenes did the same **not only with the characters but with the overall style and mood of the scene**. Looks like **AI shrinks pretty much everything if you use it sequentially on the same asset.
 
