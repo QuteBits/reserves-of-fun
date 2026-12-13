@@ -16,6 +16,23 @@ Maybe the best image describing my **layered process** and overall progress in o
 
 ![](img/iterations-mini.jpg)
 
+Overall progress, day-by-day:
+
+- Ideation
+    - 30.12 Tried FLUX for the first time, generated 2 shots with a bear
+    - 01.12 Watching YouTube tutorials
+    - 02.12 Getting inspiration
+    - 03.12 **Story: done**
+    - 04.12 **Music: done**
+    - 05.12 **Art direction: done** (experimented with several styles)
+    - 06.12 Storyboard (v1)
+- Implementation (starting from this point I was generating shots every day)
+    - 07.12 Storyboard (v2), renders (v1, a couple of key scene drafts), editing (v1, aligning key scenes to music)
+    - 08.12 **Storyboard: done** (v3), main character sheets (v1), renders (v2)
+    - 09.12 **Character sheets: done** (v2), **props: done**, **locations: done**, editing (v2), renders (v3)
+    - 10.12 Renders (v4), editing (v3)
+    - 11.12 **Editing: done** (v4), "post-production" or **Renders: done** (v5, basically adding details, fixing mistakes and doing rerenders)
+
 ## 17.11.2026
 
 https://www.encodeclub.com/programmes/bfl-flux-in-production
@@ -234,7 +251,7 @@ Current workflow and status:
 7. [30%](gemma3-12B + ElevenLabs + Suno) Audio - Audio effects, narrator voice, character dialogue snippets
     - still need some dialogue snippets done
     - still need some environment audio snippets
-8. [0%](gemma3-12B + FLUX 3.0) Videos - final renders of the scenes, just enough materials for one good edit
+8. [0%](gemma3-12B + FLUX 3.0) Renders - final renders of the scenes, just enough materials for one good edit
 9. [0%](manual) Editing - Prepare the final cut
 ```
 
