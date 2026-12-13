@@ -3,8 +3,10 @@
 ![](img/poster-opera.jpg)
 
 _TL;DR: watch the final cut: [Reserves *f Fun: Wrath of the Caterpillar](https://www.youtube.com/watch?v=ubiMyTVZzoE)_
-_Note: Soundtrack (4 tracks) can be found in the `./ost` folder as `.mp3` files_
-_Note: Final story, artistic direction and storyboard are at the end of this diary_
+
+- _Note: Soundtrack (4 tracks) can be found in the `./ost` folder as `.mp3` files_
+- _Note: Final story, artistic direction and storyboard are at the end of this diary_
+- _Note: there are also some bonus POST-HACKATHON materials I've published on 13.12 (the [vibe reel](https://www.youtube.com/watch?v=jUcBWoMN9q8) and [video visualisers](https://www.youtube.com/playlist?list=PLam7ww86P-Fc) for the OST used in the trailer)_
 
 **Reserves \*f Fun** is an AI-generated trailer for a fictional **neo action adventure** about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
 
@@ -544,5 +546,18 @@ The plot and scenario for a movie trailer is the following. Study it and help me
 
 Created a small vibe video for one of the soundtrack songs, I think I should do that for all of them. Or at least **release the soundtrack** on YouTube or something.
 
-![](img/nightdrive.PNG)
-![](img/nightdrive-2.PNG)
+<!-- ![](img/nightdrive.PNG) -->
+<!-- ![](img/nightdrive-2.PNG) -->
+
+## 13.12.2026
+
+Completed and published the "B-Sides pack":
+
+- the [whole soundtrack](https://www.youtube.com/playlist?list=PLam7ww86P-Fc) with slightly moving background as a cover. I really like it :)
+
+![](img/ost.PNG)
+
+- and a [vibe reel](https://www.youtube.com/watch?v=jUcBWoMN9q8) on the credits track
+
+![](img/nightdrive-3.PNG)
+![](img/nightdrive-4.PNG)
