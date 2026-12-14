@@ -6,7 +6,7 @@ _TL;DR: watch the final cut: [Reserves *f Fun: Wrath of the Caterpillar](https:/
 
 - _Note: Soundtrack (4 tracks) can be found in the `./ost` folder as `.mp3` files_
 - _Note: Final story, artistic direction and storyboard are at the end of this diary_
-- _Note: there are also some bonus POST-HACKATHON materials I've published between 13-14.12 (the [vibe reel](https://www.youtube.com/watch?v=jUcBWoMN9q8), ["deleted scene of Dave"](https://www.youtube.com/watch?v=AIcIsyxs6RA) and [video visualisers](https://www.youtube.com/playlist?list=PLam7ww86P-Fc) for the OST used in the trailer)_
+- _Note: there are also some bonus POST-HACKATHON materials I've published between 13-14.12 (the [vibe reel](https://www.youtube.com/watch?v=jUcBWoMN9q8), ["deleted scene of Dave"](https://www.youtube.com/watch?v=7vhQziafzVs) and [video visualisers](https://www.youtube.com/playlist?list=PLam7ww86P-Fc) for the OST used in the trailer)_
 
 **Reserves \*f Fun** is an AI-generated trailer for a fictional **neo action adventure** about a group of friends embarking on an exciting adventure. Or at least that's what they thought...
 
@@ -566,6 +566,6 @@ Completed and published the "B-Sides pack":
 ![](img/nightdrive-3.PNG)
 ![](img/nightdrive-4.PNG)
 
-- and a [deleted scene of Dave](https://www.youtube.com/watch?v=AIcIsyxs6RA) which was super fun to create :D
+- and a [deleted scene of Dave](https://www.youtube.com/watch?v=7vhQziafzVs) which was super fun to create :D
 
 ![](img/dave-scene.PNG)
