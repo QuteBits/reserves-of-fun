@@ -63,7 +63,7 @@ Well, that's nonsense I thought - and did a remix with 3.1 straight away. The co
 
 ![](img/roadster.PNG)
 
-I also saw some people being able to generate seriously cool shots. The most memorable one was probably a drunk western guy telling his young daughter (I suppose) that he is to be liked. Not gonna judge the plot but the visuals and audio sync were something that made me want to rewatch the scene several times over:
+I also saw some people being able to generate seriously cool shots. The most memorable one was probably a western guy drinking whiskey and telling his young daughter (I suppose) that he is to be liked. Not gonna judge the plot but the visuals and audio sync were something that made me want to rewatch the scene several times over:
 
 ![](img/cowboy.PNG)
 
@@ -84,7 +84,7 @@ Lighting & Palette: Classic Western naturalism, rich ochre, sepia, warm terracot
 Audio & Atmosphere: Gentle creak of wooden floorboards, faint dry wind and distant crickets outside, the quiet clink of a glass set down on timber, intimate close-miked dialogue with natural pauses.
 ```
 
-I mean, look at him go, drinking whiskey with milk! Life must be tough out there...
+I mean, look at him go, whiskey with milk! Life must be tough out there...
 
 ![](img/look-at-him-go-milk.PNG)
 
@@ -569,3 +569,13 @@ Completed and published the "B-Sides pack":
 - and a [deleted scene of Dave](https://www.youtube.com/watch?v=7vhQziafzVs) which was super fun to create :D
 
 ![](img/dave-scene.PNG)
+
+## 16.12.2026
+
+Finals ceremony! Didn't win anything but learned a lot from simply watching what did all the other contestants come up with (and props to all the winners, well deserved).
+
+Anyways, I've also noticed that today is the last day for the **500000$ Prompt Battle** competition at Higgsfield and it's about creating prompts that "break" AI in some ways ;) Sounds like a lot of fun, going to try to submit something there as well...
+
+![](img/not-very-safe.PNG)
+
+THE END.
